@@ -1,77 +1,40 @@
-Running 68 searches (2026-11-28T21:46:22+00:00)
-  [1/68]    one-way  HND→SEA Feb 20: USD 891  American
+Running 68 searches (2026-11-29T10:31:02+00:00)
+  [1/68]    one-way  HND→SEA Feb 20: USD 841  China Airlines
   [2/68]    one-way  HND→SEA Feb 21: USD 891  American
-  [3/68]    one-way  HND→SEA Feb 22: USD 714  Philippine Airlines
-  [4/68]    one-way  HND→YVR Feb 20: USD 805  EVA Air
+  [3/68]    one-way  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [4/68]    one-way  HND→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [5/68]    one-way  HND→YVR Feb 21: USD 753  EVA Air
-  [6/68]    one-way  HND→YVR Feb 22: USD 753  EVA Air
-  [7/68]    one-way  NRT→SEA Feb 20: USD 781  EVA Air
+  [6/68]    one-way  HND→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [7/68]    one-way  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 232 (char 231)
   [8/68]    one-way  NRT→SEA Feb 21: USD 846  Korean Air
-  [9/68]    one-way  NRT→SEA Feb 22: USD 824  Philippine Airlines
-  [10/68]    one-way  NRT→YVR Feb 20: USD 789  EVA Air
+  [9/68]    one-way  NRT→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
+  [10/68]    one-way  NRT→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
   [11/68]    one-way  NRT→YVR Feb 21: USD 979  Cathay Pacific
-  [12/68]    one-way  NRT→YVR Feb 22: USD 724  Trinity Airways
+  [12/68]    one-way  NRT→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 233 (char 232)
   [13/68]    one-way  SEA→CTS Feb 12: USD 771  Delta, Korean Air
   [14/68]    one-way  SEA→CTS Feb 13: USD 771  Delta, Korean Air
-  [15/68]    one-way  SEA→CTS Feb 14: USD 550  ANA
-  [16/68]    one-way  SEA→CTS Feb 15: USD 550  ANA
-  [17/68]    one-way  YVR→CTS Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [15/68]    one-way  SEA→CTS Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [16/68]    one-way  SEA→CTS Feb 15: ERROR JSONDecodeError: Extra data: line 1 column 233 (char 232)
+  [17/68]    one-way  YVR→CTS Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
   [18/68]    one-way  YVR→CTS Feb 13: USD 658  Cathay Pacific
-  [19/68]    one-way  YVR→CTS Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
-  [20/68]    one-way  YVR→CTS Feb 15: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [19/68]    one-way  YVR→CTS Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
+  [20/68]    one-way  YVR→CTS Feb 15: USD 535  Cathay Pacific
   [21/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 20: USD 1,897  ANA, Air Do
-  [22/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 21: USD 2,162  Delta, JAL
-  [23/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 22: USD 1,745  ANA, Air Do
-  [24/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 20: USD 1,344  Korean Air
   [25/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 21: USD 2,100  Air Canada
-  [26/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 22: ERROR TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendSe
-  [27/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 20: USD 1,897  ANA, Air Do
-  [28/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 21: USD 2,104  Delta, ANA
-  [29/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 22: USD 1,730  Delta, ANA
-  [30/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 20: USD 1,872  ANA, Air Do
-  [31/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 21: USD 2,100  ANA, Air Do
-  [32/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 22: USD 1,598  ANA, Air Do
-  [33/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 20: USD 1,698  JAL
-  [34/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 21: ERROR TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendSe
-  [35/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 22: USD 1,153  JAL
-  [36/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 20: USD 1,239  Korean Air
+  [34/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 21: USD 1,321  JAL
+  [36/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 20: ERROR TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendSe
   [37/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 21: USD 1,183  JAL
-  [38/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 22: ERROR TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendSe
+  [39/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 20: USD 1,697  JAL
   [40/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 21: USD 1,541  JAL
-  [41/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 22: USD 1,152  JAL
-  [44/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 22: USD 1,085  JAL
-  [45/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 20: USD 1,030  ANA
-  [46/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 21: USD 1,197  ANA
+  [46/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 21: ERROR TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendSe
   [47/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 22: USD 995  ANA
-  [48/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 20: USD 1,357  JAL
-  [49/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 21: USD 1,195  JAL
   [50/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 22: USD 1,102  JAL
-  [51/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 20: USD 1,065  ANA
-  [52/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 21: USD 1,232  ANA
-  [54/68] multi-city  YVR→CTS Feb 13  +  NRT→YVR Feb 20: USD 1,626  Korean Air
-  [58/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 21: USD 1,365  ANA, Air Do
-  [59/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 22: USD 1,150  JAL
-  [60/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 20: USD 1,381  JAL
-  [61/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 21: USD 1,125  JAL
+  [53/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 22: USD 1,030  ANA
+  [57/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 20: USD 1,233  ANA, Air Do
   [62/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 22: USD 1,032  JAL
-  [63/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 20: USD 1,198  ANA, Air Do
-  [64/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 21: USD 1,365  ANA, Air Do
-  [65/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 22: USD 1,114  JAL
-  [67/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 21: USD 1,217  JAL, Jetstar
-  [68/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 22: USD 989  Air Canada
-Done: 54 prices saved, 6 errors.
+Done: 20 prices saved, 13 errors.
 
 ALERTS:
-  YVR Feb 12–Feb 22: USD 995 (1 ticket · home from HND) — down 416 from 1,411
-  YVR Feb 12–Feb 20: USD 1,030 (1 ticket · home from HND) — down 433 from 1,463
-  YVR Feb 14–Feb 22: USD 1,032 (1 ticket · home from NRT) — down 288 from 1,320
-  YVR Feb 13–Feb 20: USD 1,065 (1 ticket · home from HND) — down 398 from 1,463
-  SEA Feb 15–Feb 22: USD 1,085 (1 ticket · home from NRT) — down 179 from 1,264
-  YVR Feb 14–Feb 21: USD 1,125 (1 ticket · home from NRT) — down 195 from 1,320
-  SEA Feb 14–Feb 22: USD 1,153 (1 ticket · home from HND) — down 111 from 1,264
-  SEA Feb 14–Feb 21: USD 1,183 (1 ticket · home from NRT) — down 258 from 1,441
-  YVR Feb 12–Feb 21: USD 1,195 (1 ticket · home from NRT) — down 216 from 1,411
-  YVR Feb 13–Feb 21: USD 1,232 (1 ticket · home from HND) — down 179 from 1,411
-  SEA Feb 14–Feb 20: USD 1,239 (1 ticket · home from NRT) — down 202 from 1,441
-  SEA Feb 12–Feb 20: USD 1,344 (1 ticket · home from NRT) — down 318 from 1,662
+  YVR Feb 13–Feb 22: USD 1,030 (1 ticket · home from HND) — down 352 from 1,382
+  YVR Feb 14–Feb 20: USD 1,233 (1 ticket · home from HND) — down 148 from 1,381
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
