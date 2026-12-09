@@ -1,79 +1,83 @@
-Running 76 searches (2026-12-09T00:47:51+00:00)
-  [1/76]    one-way  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [2/76]    one-way  HND→SEA Feb 21: USD 889  Korean Air
-  [3/76]    one-way  HND→SEA Feb 22: USD 770  China Airlines
-  [4/76]    one-way  HND→YVR Feb 20: USD 973  EVA Air
-  [5/76]    one-way  HND→YVR Feb 21: USD 901  EVA Air
-  [6/76]    one-way  HND→YVR Feb 22: USD 800  EVA Air
-  [7/76]    one-way  NRT→SEA Feb 20: USD 775  EVA Air
-  [8/76]    one-way  NRT→SEA Feb 21: USD 878  Philippine Airlines
-  [9/76]    one-way  NRT→SEA Feb 22: USD 825  EVA Air
-  [10/76]    one-way  NRT→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [11/76]    one-way  NRT→YVR Feb 21: USD 736  Trinity Airways
-  [12/76]    one-way  NRT→YVR Feb 22: USD 719  Trinity Airways
-  [13/76]    one-way  SEA→HND Feb 12: USD 792  Delta
+Running 76 searches (2026-12-09T14:57:45+00:00)
+  [1/76]    one-way  HND→SEA Feb 20: USD 787  EVA Air
+  [2/76]    one-way  HND→SEA Feb 21: USD 833  China Airlines
+  [3/76]    one-way  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [4/76]    one-way  HND→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [5/76]    one-way  HND→YVR Feb 21: USD 898  EVA Air
+  [6/76]    one-way  HND→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [7/76]    one-way  NRT→SEA Feb 20: USD 823  EVA Air
+  [8/76]    one-way  NRT→SEA Feb 21: USD 887  Korean Air
+  [9/76]    one-way  NRT→SEA Feb 22: USD 823  EVA Air
+  [10/76]    one-way  NRT→YVR Feb 20: USD 969  Cathay Pacific
+  [11/76]    one-way  NRT→YVR Feb 21: USD 781  EVA Air
+  [12/76]    one-way  NRT→YVR Feb 22: USD 717  Trinity Airways
+  [13/76]    one-way  SEA→HND Feb 12: USD 761  Delta, Korean Air
   [14/76]    one-way  SEA→HND Feb 13: USD 560  American
   [15/76]    one-way  SEA→HND Feb 14: USD 559  United
-  [16/76]    one-way  SEA→HND Feb 15: USD 543  Korean Air
-  [17/76]    one-way  SEA→NRT Feb 12: USD 601  Delta, Korean Air
-  [18/76]    one-way  SEA→NRT Feb 13: USD 560  American
-  [19/76]    one-way  SEA→NRT Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [16/76]    one-way  SEA→HND Feb 15: USD 547  American
+  [17/76]    one-way  SEA→NRT Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [18/76]    one-way  SEA→NRT Feb 13: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [19/76]    one-way  SEA→NRT Feb 14: USD 528  Alaska, JAL
   [20/76]    one-way  SEA→NRT Feb 15: USD 528  Alaska, JAL
-  [21/76]    one-way  YVR→HND Feb 12: USD 505  Air Canada, ANA
-  [22/76]    one-way  YVR→HND Feb 13: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [23/76]    one-way  YVR→HND Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [24/76]    one-way  YVR→HND Feb 15: USD 556  Korean Air
+  [21/76]    one-way  YVR→HND Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [22/76]    one-way  YVR→HND Feb 13: USD 887  China Airlines
+  [23/76]    one-way  YVR→HND Feb 14: USD 556  Korean Air
+  [24/76]    one-way  YVR→HND Feb 15: USD 628  Cathay Pacific
   [25/76]    one-way  YVR→NRT Feb 12: USD 581  Trinity Airways
-  [26/76]    one-way  YVR→NRT Feb 13: USD 570  WestJet
+  [26/76]    one-way  YVR→NRT Feb 13: USD 571  WestJet
   [27/76]    one-way  YVR→NRT Feb 14: USD 556  Korean Air
-  [28/76]    one-way  YVR→NRT Feb 15: USD 539  Trinity Airways
+  [28/76]    one-way  YVR→NRT Feb 15: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [29/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 20: USD 1,356  EVA Air
-  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: USD 1,543  EVA Air
-  [31/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 22: USD 1,422  EVA Air
+  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [31/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [32/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 20: USD 1,309  EVA Air
   [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [34/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 22: USD 985  American
-  [35/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: USD 1,038  United
+  [35/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 20: USD 1,228  EVA Air
+  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: USD 1,422  Delta, Korean Air
+  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: USD 968  United
+  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: USD 1,271  EVA Air
+  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: USD 1,256  Cathay Pacific
+  [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: USD 1,065  Korean Air
   [41/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 20: USD 1,286  Korean Air
-  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: USD 1,244  Delta, Korean Air
-  [43/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 22: USD 1,119  Delta, Korean Air
-  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: USD 1,223  United
-  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: USD 1,244  Delta, Korean Air
-  [46/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [47/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 20: USD 1,154  United, ANA
+  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: USD 1,338  Delta, Korean Air
+  [43/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 22: USD 1,213  Delta, Korean Air
+  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: USD 1,338  Delta, Korean Air
+  [46/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 22: USD 996  American
+  [47/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 20: USD 1,173  United
   [48/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 21: USD 1,088  Delta, Korean Air
-  [49/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [50/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [49/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 22: USD 935  Korean Air
+  [50/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 20: USD 976  Korean Air
   [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: USD 1,203  China Airlines
   [52/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 22: USD 935  Korean Air
-  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: USD 1,335  Air Canada, ANA
-  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: USD 1,158  Air Canada, ANA
-  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: USD 1,156  Air Canada, ANA
-  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: USD 1,290  United
-  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: USD 1,351  Delta
-  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: USD 1,212  Delta
-  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: USD 1,094  Korean Air
-  [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: USD 1,094  Korean Air
-  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: USD 1,044  United
-  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: USD 1,094  Korean Air
-  [63/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 21: USD 1,094  Korean Air
-  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: USD 1,061  American
-  [65/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 20: USD 1,367  Trinity Airways
-  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [67/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 22: USD 1,180  Air Canada, Jetstar
-  [68/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 20: USD 1,264  WestJet
-  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: USD 1,517  Air Canada, Cathay Pacific
-  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: USD 1,062  United
-  [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: USD 1,041  Korean Air
-  [72/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 21: USD 1,041  Korean Air
-  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: USD 939  Korean Air
-  [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: USD 1,041  Korean Air
-  [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: USD 1,041  Korean Air
-  [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: USD 939  Korean Air
-Done: 61 prices saved, 15 errors.
+  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: USD 1,455  EVA Air
+  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
+  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: USD 1,309  American
+  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: USD 1,291  United
+  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: USD 1,432  United
+  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: USD 1,095  Korean Air
+  [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: USD 1,045  United
+  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: USD 1,376  Cathay Pacific
+  [63/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 21: USD 1,347  Korean Air
+  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: USD 1,062  American
+  [65/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 20: USD 1,369  Trinity Airways
+  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: USD 1,240  Air Canada, Jetstar
+  [67/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 22: USD 1,168  Air Canada, Jetstar
+  [68/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 20: USD 1,265  WestJet
+  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: USD 1,547  EVA Air
+  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: USD 1,063  United
+  [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [72/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 21: USD 1,042  Korean Air
+  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: USD 940  Korean Air
+  [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: USD 1,187  Air Canada, Jetstar
+  [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: USD 1,063  United
+Done: 60 prices saved, 16 errors.
+
+ALERTS:
+  SEA Feb 14–Feb 22: USD 935 (Round trip SEA⇄NRT) — down 343 from 1,278
+  SEA Feb 15–Feb 20: USD 976 (Round trip SEA⇄NRT) — down 327 from 1,303
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
