@@ -1,63 +1,38 @@
-Running 68 searches (2026-12-09T14:57:46+00:00)
-  [1/68]    one-way  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
-  [2/68]    one-way  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [3/68]    one-way  HND→SEA Feb 22: USD 768  China Airlines
-  [4/68]    one-way  HND→YVR Feb 20: USD 898  EVA Air
-  [5/68]    one-way  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
-  [6/68]    one-way  HND→YVR Feb 22: USD 835  China Airlines
-  [7/68]    one-way  NRT→SEA Feb 20: USD 823  EVA Air
-  [8/68]    one-way  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [9/68]    one-way  NRT→SEA Feb 22: USD 823  EVA Air
-  [10/68]    one-way  NRT→YVR Feb 20: USD 969  Cathay Pacific
-  [11/68]    one-way  NRT→YVR Feb 21: USD 781  EVA Air
-  [12/68]    one-way  NRT→YVR Feb 22: USD 717  Trinity Airways
-  [13/68]    one-way  SEA→CTS Feb 12: USD 762  Delta, Korean Air
-  [14/68]    one-way  SEA→CTS Feb 13: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
-  [15/68]    one-way  SEA→CTS Feb 14: USD 592  Korean Air
-  [16/68]    one-way  SEA→CTS Feb 15: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [17/68]    one-way  YVR→CTS Feb 12: USD 660  Cathay Pacific
-  [18/68]    one-way  YVR→CTS Feb 13: USD 660  Cathay Pacific
-  [19/68]    one-way  YVR→CTS Feb 14: USD 568  Cathay Pacific
-  [20/68]    one-way  YVR→CTS Feb 15: USD 537  Cathay Pacific
-  [21/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 20: USD 2,179  Delta, JAL
+Running 68 searches (2026-12-10T16:55:29+00:00)
+  [1/68]    one-way  HND→SEA Feb 20: USD 1,061  American
+  [2/68]    one-way  HND→SEA Feb 21: USD 885  Korean Air
+  [3/68]    one-way  HND→SEA Feb 22: USD 814  Philippine Airlines
+  [4/68]    one-way  HND→YVR Feb 20: USD 888  China Airlines
+  [5/68]    one-way  HND→YVR Feb 21: USD 779  China Airlines
+  [6/68]    one-way  HND→YVR Feb 22: USD 833  China Airlines
+  [7/68]    one-way  NRT→SEA Feb 20: USD 772  EVA Air
+  [8/68]    one-way  NRT→SEA Feb 21: USD 885  Korean Air
+  [9/68]    one-way  NRT→SEA Feb 22: USD 821  EVA Air
+  [10/68]    one-way  NRT→YVR Feb 20: USD 967  Cathay Pacific
+  [11/68]    one-way  NRT→YVR Feb 21: USD 967  Cathay Pacific
+  [12/68]    one-way  NRT→YVR Feb 22: USD 715  Trinity Airways
+  [13/68]    one-way  SEA→CTS Feb 12: USD 785  Delta, Korean Air
+  [14/68]    one-way  SEA→CTS Feb 13: USD 785  Delta, Korean Air
+  [15/68]    one-way  SEA→CTS Feb 14: USD 550  ANA
+  [16/68]    one-way  SEA→CTS Feb 15: USD 550  ANA
+  [17/68]    one-way  YVR→CTS Feb 12: USD 575  Trinity Airways
+  [18/68]    one-way  YVR→CTS Feb 13: USD 653  Cathay Pacific
+  [19/68]    one-way  YVR→CTS Feb 14: USD 563  Cathay Pacific
+  [20/68]    one-way  YVR→CTS Feb 15: USD 531  Cathay Pacific
+  [21/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 20: USD 2,179  JAL
   [22/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 21: USD 2,053  Delta, JAL
   [23/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 22: USD 1,867  JAL
   [24/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 20: USD 1,587  Korean Air
   [25/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 21: USD 2,033  Korean Air
-  [27/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 20: USD 2,179  Delta, JAL
-  [28/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 21: USD 2,053  JAL
-  [30/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 20: USD 2,031  JAL
-  [31/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 21: USD 2,031  JAL
-  [33/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 20: USD 1,711  Delta, ANA
-  [34/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 21: USD 1,585  Delta, ANA
-  [37/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 21: USD 1,676  JAL
-  [38/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 22: USD 1,458  Air Canada
-  [39/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 20: USD 1,588  ANA, Air Do
-  [40/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 21: USD 1,695  JAL
-  [41/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 22: USD 1,291  JAL
-  [42/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 20: USD 1,556  JAL
-  [43/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 21: USD 1,556  JAL
-  [44/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 22: USD 1,251  ANA, Air Do
-  [45/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 20: USD 1,068  ANA
-  [46/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 21: USD 1,209  ANA
-  [47/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 22: USD 1,016  ANA
-  [48/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 20: USD 1,205  JAL, Jetstar
-  [49/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 21: USD 1,378  JAL, Jetstar
-  [50/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 22: USD 1,170  JAL, Jetstar
-  [51/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 20: USD 1,121  ANA
-  [53/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 22: USD 1,068  ANA
-  [55/68] multi-city  YVR→CTS Feb 13  +  NRT→YVR Feb 21: USD 1,379  JAL
-  [56/68] multi-city  YVR→CTS Feb 13  +  NRT→YVR Feb 22: USD 1,171  JAL
-  [58/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 21: USD 1,430  ANA, Air Do
-  [59/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 22: USD 1,164  JAL
-  [60/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 20: USD 1,170  JAL, Jetstar
-  [61/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 21: USD 1,196  Korean Air
-  [62/68] multi-city  YVR→CTS Feb 14  +  NRT→YVR Feb 22: USD 1,135  JAL, Jetstar
-  [63/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 20: USD 1,237  ANA, Air Do
-  [64/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 21: USD 1,377  ANA, Air Do
-  [65/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 22: USD 1,184  JAL
-  [66/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 20: USD 1,170  JAL, Jetstar
-  [67/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 21: USD 1,210  Korean Air
-  [68/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 22: USD 1,132  JAL, Jetstar
-Done: 54 prices saved, 6 errors.
+  [26/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 22: USD 1,555  Air Canada
+  [28/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 21: USD 2,053  Delta, JAL
+  [29/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 22: USD 1,817  JAL
+Done: 28 prices saved, 0 errors.
+
+ALERTS:
+  SEA Feb 15–Feb 20: USD 1,322 (2 one-ways · home from NRT) — down 234 from 1,556
+  SEA Feb 14–Feb 21: USD 1,435 (2 one-ways · home from HND) — down 150 from 1,585
+  SEA Feb 13–Feb 20: USD 1,557 (2 one-ways · home from NRT) — down 474 from 2,031
+  SEA Feb 12–Feb 21: USD 1,670 (2 one-ways · home from HND) — down 363 from 2,033
+  SEA Feb 13–Feb 21: USD 1,670 (2 one-ways · home from HND) — down 361 from 2,031
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
