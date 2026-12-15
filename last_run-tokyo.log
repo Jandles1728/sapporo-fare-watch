@@ -1,86 +1,82 @@
-Running 76 searches (2026-12-14T17:32:33+00:00)
-  [1/76]    one-way  HND→SEA Feb 20: USD 884  Korean Air
-  [2/76]    one-way  HND→SEA Feb 21: USD 884  Korean Air
+Running 76 searches (2026-12-15T21:45:15+00:00)
+  [1/76]    one-way  HND→SEA Feb 20: USD 916  EVA Air
+  [2/76]    one-way  HND→SEA Feb 21: USD 905  Alaska
   [3/76]    one-way  HND→SEA Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [4/76]    one-way  HND→YVR Feb 20: USD 1,156  Korean Air
-  [5/76]    one-way  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [6/76]    one-way  HND→YVR Feb 22: USD 933  China Southern
-  [7/76]    one-way  NRT→SEA Feb 20: USD 771  EVA Air
-  [8/76]    one-way  NRT→SEA Feb 21: USD 882  Korean Air, Delta
-  [9/76]    one-way  NRT→SEA Feb 22: USD 825  STARLUX Airlines
-  [10/76]    one-way  NRT→YVR Feb 20: USD 747  China Airlines
-  [11/76]    one-way  NRT→YVR Feb 21: USD 731  Trinity Airways
-  [12/76]    one-way  NRT→YVR Feb 22: USD 714  Trinity Airways
-  [13/76]    one-way  SEA→HND Feb 12: USD 726  China Airlines
+  [4/76]    one-way  HND→YVR Feb 20: USD 677  ANA, Air Canada
+  [5/76]    one-way  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [6/76]    one-way  HND→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [7/76]    one-way  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [8/76]    one-way  NRT→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [9/76]    one-way  NRT→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [10/76]    one-way  NRT→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [11/76]    one-way  NRT→YVR Feb 21: USD 744  Trinity Airways
+  [12/76]    one-way  NRT→YVR Feb 22: USD 730  Trinity Airways
+  [13/76]    one-way  SEA→HND Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [14/76]    one-way  SEA→HND Feb 13: USD 560  American
-  [15/76]    one-way  SEA→HND Feb 14: USD 559  United
-  [16/76]    one-way  SEA→HND Feb 15: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [17/76]    one-way  SEA→NRT Feb 12: USD 694  China Airlines
+  [15/76]    one-way  SEA→HND Feb 14: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [16/76]    one-way  SEA→HND Feb 15: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [17/76]    one-way  SEA→NRT Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [18/76]    one-way  SEA→NRT Feb 13: USD 528  Alaska, JAL
   [19/76]    one-way  SEA→NRT Feb 14: USD 528  Alaska, JAL
-  [20/76]    one-way  SEA→NRT Feb 15: USD 528  Alaska, JAL
-  [21/76]    one-way  YVR→HND Feb 12: USD 804  Delta
-  [22/76]    one-way  YVR→HND Feb 13: USD 704  Delta
-  [23/76]    one-way  YVR→HND Feb 14: USD 499  Air Canada, ANA
+  [20/76]    one-way  SEA→NRT Feb 15: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [21/76]    one-way  YVR→HND Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [22/76]    one-way  YVR→HND Feb 13: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [23/76]    one-way  YVR→HND Feb 14: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [24/76]    one-way  YVR→HND Feb 15: USD 620  Cathay Pacific
-  [25/76]    one-way  YVR→NRT Feb 12: USD 615  Trinity Airways
-  [26/76]    one-way  YVR→NRT Feb 13: USD 563  WestJet
+  [25/76]    one-way  YVR→NRT Feb 12: USD 616  Trinity Airways
+  [26/76]    one-way  YVR→NRT Feb 13: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [27/76]    one-way  YVR→NRT Feb 14: USD 556  WestJet
   [28/76]    one-way  YVR→NRT Feb 15: USD 574  Trinity Airways
-  [29/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 20: USD 1,356  EVA Air
-  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: USD 1,370  China Airlines
-  [31/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 22: USD 1,227  China Airlines
-  [32/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 20: USD 1,228  EVA Air
+  [29/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 20: USD 1,571  China Airlines
+  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: USD 1,296  Korean Air
+  [31/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 22: USD 1,255  Korean Air
+  [32/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [34/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 22: USD 985  American
-  [35/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 20: USD 1,228  EVA Air
-  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: USD 1,102  Korean Air
-  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: USD 967  United
-  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: USD 1,270  EVA Air
-  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: USD 1,102  Korean Air
-  [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: USD 977  United
-  [41/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [43/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 22: USD 1,300  American
-  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: USD 1,286  Alaska, JAL
-  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: USD 1,217  American
+  [35/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: USD 981  American
+  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [41/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [43/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: USD 1,199  Alaska, JAL
+  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [46/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 22: USD 967  United
   [47/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 20: USD 1,228  EVA Air
-  [48/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 21: USD 1,235  Delta, Korean Air
-  [49/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 22: USD 1,110  Delta, Korean Air
+  [48/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [49/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 22: USD 935  Korean Air
   [50/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: USD 1,277  Korean Air
-  [52/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 22: USD 935  Korean Air
-  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: USD 1,376  EVA Air
-  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: USD 1,050  Air Canada, ANA
-  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: USD 1,049  Air Canada, ANA
-  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: USD 1,123  United
-  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: USD 1,261  United
-  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: USD 1,048  American
-  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: USD 1,049  Air Canada, ANA
-  [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: USD 1,220  United
-  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: USD 1,048  American
-  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: USD 1,242  United
-  [63/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 21: USD 1,334  Cathay Pacific
-  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: USD 1,048  American
-  [65/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 20: USD 1,387  American, JAL
-  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: USD 1,272  Air Canada, Jetstar
-  [67/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [68/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 20: USD 1,226  American, JAL
-  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: USD 1,313  American, JAL
-  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: USD 1,049  United
-  [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: USD 1,194  Air Canada, Jetstar
-  [72/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 21: USD 1,220  Air Canada, Jetstar
-  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: USD 1,049  United
-  [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: USD 1,194  Air Canada, Jetstar
-  [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: USD 1,281  Trinity Airways
+  [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: USD 1,423  Air Canada
+  [52/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 22: USD 977  United
+  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: USD 1,050  Air Canada, ANA
+  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: USD 1,049  American
+  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: USD 1,050  Air Canada, ANA
+  [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [63/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: USD 1,049  American
+  [65/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 20: USD 1,251  Air Canada, Jetstar
+  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: USD 1,400  Trinity Airways
+  [67/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [68/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
+  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: USD 1,050  United
+  [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [72/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 21: USD 1,326  Air Canada, Jetstar
+  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: USD 1,050  United
+  [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: USD 1,195  Air Canada, Jetstar
+  [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-Done: 67 prices saved, 9 errors.
+Done: 33 prices saved, 43 errors.
 
 ALERTS:
-  SEA Feb 14–Feb 22: USD 967 (Round trip SEA⇄HND) — down 278 from 1,245
-  YVR Feb 12–Feb 21: USD 1,050 (Round trip YVR⇄HND) — down 276 from 1,326
-  SEA Feb 14–Feb 21: USD 1,102 (Round trip SEA⇄HND) — down 143 from 1,245
-  SEA Feb 15–Feb 21: USD 1,102 (Round trip SEA⇄HND) — down 175 from 1,277
-  SEA Feb 13–Feb 21: USD 1,217 (Round trip SEA⇄NRT) — down 119 from 1,336
+  YVR Feb 12–Feb 20: USD 1,251 (Round trip YVR⇄NRT) — down 111 from 1,362
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
