@@ -1,6 +1,16 @@
-Running 76 searches (2026-12-21T09:00:58+00:00)
-  [1/76]    one-way  HND→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [23/76]    one-way  YVR→HND Feb 14: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
-Done: 0 prices saved, 3 errors.
+Running 76 searches (2026-12-21T22:06:21+00:00)
+  [2/76]    one-way  HND→SEA Feb 21: USD 1,006  American
+  [3/76]    one-way  HND→SEA Feb 22: USD 611  American
+  [5/76]    one-way  HND→YVR Feb 21: USD 968  EVA Air
+  [17/76]    one-way  SEA→NRT Feb 12: ERROR JSONDecodeError: Extra data: line 1 column 234 (char 233)
+  [18/76]    one-way  SEA→NRT Feb 13: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [24/76]    one-way  YVR→HND Feb 15: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: USD 1,351  Korean Air
+  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: USD 1,206  Korean Air
+  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: USD 1,199  Alaska, JAL
+  [46/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 22: USD 967  United
+  [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 7 prices saved, 6 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
