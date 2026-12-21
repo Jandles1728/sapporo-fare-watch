@@ -1,4 +1,37 @@
-Running 68 searches (2026-12-21T09:01:12+00:00)
+Running 68 searches (2026-12-21T22:06:18+00:00)
+  [1/68]    one-way  HND→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
   [5/68]    one-way  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-Done: 0 prices saved, 1 errors.
+  [9/68]    one-way  NRT→SEA Feb 22: USD 616  Korean Air
+  [17/68]    one-way  YVR→CTS Feb 12: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [22/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 21: USD 2,179  Delta, JAL
+  [24/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 20: USD 2,364  Air Canada
+  [25/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 21: USD 1,920  Air Canada
+  [26/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 22: USD 1,450  Korean Air
+  [27/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 20: USD 2,037  ANA, Air Do
+  [29/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 22: USD 2,076  JAL
+  [30/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 20: USD 1,972  Air Canada
+  [33/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 20: USD 1,615  ANA, Air Do
+  [34/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 21: USD 1,795  ANA, Air Do
+  [35/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 22: USD 1,640  ANA, Air Do
+  [36/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 20: USD 1,887  Air Canada
+  [38/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 22: USD 1,318  ANA, Air Do
+  [39/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 20: USD 1,615  ANA, Air Do
+  [40/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 21: USD 1,817  Delta, ANA
+  [41/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 22: USD 1,545  JAL
+  [42/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 20: USD 1,613  Air Canada
+  [43/68] multi-city  SEA→CTS Feb 15  +  NRT→SEA Feb 21: USD 1,613  JAL
+  [48/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 20: USD 1,281  JAL, Jetstar
+  [52/68] multi-city  YVR→CTS Feb 13  +  HND→YVR Feb 21: USD 1,114  ANA
+  [58/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 21: USD 1,281  ANA, Air Do
+  [59/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 22: USD 1,229  JAL
+  [63/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 20: USD 1,229  ANA, Air Do
+  [64/68] multi-city  YVR→CTS Feb 15  +  HND→YVR Feb 21: USD 1,229  ANA, Air Do
+  [66/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 20: USD 1,246  JAL, Jetstar
+  [67/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 21: USD 1,301  JAL, Jetstar
+  [68/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 22: USD 1,203  JAL, Jetstar
+Done: 27 prices saved, 3 errors.
+
+ALERTS:
+  SEA Feb 14–Feb 22: USD 1,318 (1 ticket · home from NRT) — down 533 from 1,851
+  SEA Feb 14–Feb 20: USD 1,615 (1 ticket · home from HND) — down 272 from 1,887
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
