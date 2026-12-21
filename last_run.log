@@ -1,24 +1,4 @@
-Running 68 searches (2026-12-20T18:29:40+00:00)
-  [1/68]    one-way  HND→SEA Feb 20: USD 1,159  Delta
-  [4/68]    one-way  HND→YVR Feb 20: USD 802  ANA, Air Canada
-  [5/68]    one-way  HND→YVR Feb 21: USD 968  EVA Air
-  [6/68]    one-way  HND→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [7/68]    one-way  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [8/68]    one-way  NRT→SEA Feb 21: USD 928  STARLUX Airlines
-  [24/68] multi-city  SEA→CTS Feb 12  +  NRT→SEA Feb 20: USD 2,364  Air Canada
-  [27/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 20: USD 2,179  Delta, JAL
-  [29/68] multi-city  SEA→CTS Feb 13  +  HND→SEA Feb 22: USD 2,076  JAL
-  [30/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 20: USD 1,864  Air Canada
-  [32/68] multi-city  SEA→CTS Feb 13  +  NRT→SEA Feb 22: USD 1,733  Air Canada
-  [35/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 22: USD 1,851  JAL
-  [36/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 20: USD 1,887  Air Canada
-  [41/68] multi-city  SEA→CTS Feb 15  +  HND→SEA Feb 22: USD 1,545  JAL
-  [45/68] multi-city  YVR→CTS Feb 12  +  HND→YVR Feb 20: USD 1,058  ANA
-  [48/68] multi-city  YVR→CTS Feb 12  +  NRT→YVR Feb 20: USD 1,311  JAL, Jetstar
-  [57/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 20: USD 1,276  ANA, Air Do
-  [58/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 21: USD 1,276  ANA, Air Do
-Done: 16 prices saved, 2 errors.
-
-ALERTS:
-  YVR Feb 12–Feb 20: USD 1,058 (1 ticket · home from HND) — down 253 from 1,311
+Running 68 searches (2026-12-21T09:01:12+00:00)
+  [5/68]    one-way  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 0 prices saved, 1 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
