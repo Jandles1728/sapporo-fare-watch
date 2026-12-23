@@ -1,8 +1,4 @@
-Running 68 searches (2026-12-22T20:26:59+00:00)
+Running 68 searches (2026-12-23T08:51:12+00:00)
   [1/68]    one-way  HND→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [7/68]    one-way  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [8/68]    one-way  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [11/68]    one-way  NRT→YVR Feb 21: USD 907  Philippine Airlines
-  [15/68]    one-way  SEA→CTS Feb 14: USD 550  Delta, Korean Air
-Done: 2 prices saved, 3 errors.
+Done: 0 prices saved, 1 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
