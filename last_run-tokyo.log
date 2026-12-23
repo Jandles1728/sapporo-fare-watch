@@ -1,23 +1,7 @@
-Running 76 searches (2026-12-22T20:26:51+00:00)
-  [1/76]    one-way  HND→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [5/76]    one-way  HND→YVR Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [10/76]    one-way  NRT→YVR Feb 20: USD 907  Philippine Airlines
-  [11/76]    one-way  NRT→YVR Feb 21: USD 907  Philippine Airlines
-  [12/76]    one-way  NRT→YVR Feb 22: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [13/76]    one-way  SEA→HND Feb 12: USD 642  Korean Air
-  [14/76]    one-way  SEA→HND Feb 13: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [16/76]    one-way  SEA→HND Feb 15: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [17/76]    one-way  SEA→NRT Feb 12: USD 640  Delta, Korean Air
-  [20/76]    one-way  SEA→NRT Feb 15: USD 528  Alaska, JAL
-  [21/76]    one-way  YVR→HND Feb 12: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [22/76]    one-way  YVR→HND Feb 13: ERROR JSONDecodeError: Extra data: line 1 column 235 (char 234)
-  [28/76]    one-way  YVR→NRT Feb 15: USD 453  WestJet
-  [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: USD 1,131  China Airlines
-  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [41/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
-  [50/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-Done: 7 prices saved, 13 errors.
+Running 76 searches (2026-12-23T08:50:52+00:00)
+  [19/76]    one-way  SEA→NRT Feb 14: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: ERROR JSONDecodeError: Extra data: line 1 column 236 (char 235)
+  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 0 prices saved, 4 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
