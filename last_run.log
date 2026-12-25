@@ -1,5 +1,5 @@
-Running 68 searches (2026-12-24T20:00:23+00:00)
-  [13/68]    one-way  SEA→CTS Feb 12: USD 871  Korean Air
+Running 68 searches (2026-12-25T09:05:57+00:00)
+  [15/68]    one-way  SEA→CTS Feb 14: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [17/68]    one-way  YVR→CTS Feb 12: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-Done: 1 prices saved, 1 errors.
+Done: 0 prices saved, 2 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
