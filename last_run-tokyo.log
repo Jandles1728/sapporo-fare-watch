@@ -1,26 +1,6 @@
-Running 76 searches (2026-12-24T20:00:01+00:00)
-  [1/76]    one-way  HND→SEA Feb 20: USD 1,137  Delta
-  [2/76]    one-way  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [3/76]    one-way  HND→SEA Feb 22: USD 610  American
-  [4/76]    one-way  HND→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [5/76]    one-way  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [6/76]    one-way  HND→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [7/76]    one-way  NRT→SEA Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [10/76]    one-way  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [11/76]    one-way  NRT→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [18/76]    one-way  SEA→NRT Feb 13: USD 559  United
-  [19/76]    one-way  SEA→NRT Feb 14: USD 494  WestJet
-  [22/76]    one-way  YVR→HND Feb 13: USD 917  United, ANA
-  [26/76]    one-way  YVR→NRT Feb 13: USD 549  WestJet
-  [27/76]    one-way  YVR→NRT Feb 14: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: USD 1,210  China Airlines
-  [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: USD 1,189  Korean Air
-Done: 8 prices saved, 12 errors.
-
-ALERTS:
-  SEA Feb 15–Feb 21: USD 1,210 (Round trip SEA⇄HND) — down 225 from 1,435
+Running 76 searches (2026-12-25T09:06:01+00:00)
+  [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 0 prices saved, 3 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
