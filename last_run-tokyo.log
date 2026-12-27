@@ -1,7 +1,5 @@
-Running 76 searches (2026-12-26T18:54:17+00:00)
-  [52/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Running 76 searches (2026-12-27T08:55:37+00:00)
   [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-  [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
-Done: 0 prices saved, 4 errors.
+  [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: ERROR ValueError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 0 prices saved, 2 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
