@@ -1,4 +1,4 @@
-Running 76 searches (2026-12-29T09:41:32+00:00)
+Running 76 searches (2026-12-29T21:15:05+00:00)
   [1/76]    one-way  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [2/76]    one-way  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [3/76]    one-way  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
@@ -6,74 +6,74 @@ Running 76 searches (2026-12-29T09:41:32+00:00)
   [5/76]    one-way  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [6/76]    one-way  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [7/76]    one-way  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [8/76]    one-way  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [8/76]    one-way  NRT→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [9/76]    one-way  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [10/76]    one-way  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [10/76]    one-way  NRT→YVR Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [11/76]    one-way  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [12/76]    one-way  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [12/76]    one-way  NRT→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [13/76]    one-way  SEA→HND Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [14/76]    one-way  SEA→HND Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [14/76]    one-way  SEA→HND Feb 13: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [15/76]    one-way  SEA→HND Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [16/76]    one-way  SEA→HND Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [17/76]    one-way  SEA→NRT Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [17/76]    one-way  SEA→NRT Feb 12: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [18/76]    one-way  SEA→NRT Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [19/76]    one-way  SEA→NRT Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [20/76]    one-way  SEA→NRT Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [20/76]    one-way  SEA→NRT Feb 15: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [21/76]    one-way  YVR→HND Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [22/76]    one-way  YVR→HND Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [23/76]    one-way  YVR→HND Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [24/76]    one-way  YVR→HND Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [25/76]    one-way  YVR→NRT Feb 12: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [26/76]    one-way  YVR→NRT Feb 13: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [23/76]    one-way  YVR→HND Feb 14: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [24/76]    one-way  YVR→HND Feb 15: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [25/76]    one-way  YVR→NRT Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [26/76]    one-way  YVR→NRT Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [27/76]    one-way  YVR→NRT Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [28/76]    one-way  YVR→NRT Feb 15: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [28/76]    one-way  YVR→NRT Feb 15: ERROR PageFetchError: Google Flights answered with error 13 instead of flights.
   [29/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [30/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [31/76] round-trip  SEA→HND Feb 12  +  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [32/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [32/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 20: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [33/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [34/76] round-trip  SEA→HND Feb 13  +  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [35/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [36/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [37/76] round-trip  SEA→HND Feb 14  +  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [38/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 20: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [39/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [40/76] round-trip  SEA→HND Feb 15  +  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [41/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [42/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [43/76] round-trip  SEA→NRT Feb 12  +  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [44/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [45/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [46/76] round-trip  SEA→NRT Feb 13  +  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [47/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [48/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [49/76] round-trip  SEA→NRT Feb 14  +  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [50/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [51/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 21: USD 1,183  Alaska, JAL
   [52/76] round-trip  SEA→NRT Feb 15  +  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [53/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [54/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [55/76] round-trip  YVR→HND Feb 12  +  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [56/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 20: USD 1,237  ANA
+  [57/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 21: USD 1,303  Delta
+  [58/76] round-trip  YVR→HND Feb 13  +  HND→YVR Feb 22: USD 1,049  ANA
+  [59/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [60/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [61/76] round-trip  YVR→HND Feb 14  +  HND→YVR Feb 22: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [62/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [63/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [64/76] round-trip  YVR→HND Feb 15  +  HND→YVR Feb 22: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
   [65/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [66/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [67/76] round-trip  YVR→NRT Feb 12  +  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [68/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [69/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [70/76] round-trip  YVR→NRT Feb 13  +  NRT→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [71/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [72/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [73/76] round-trip  YVR→NRT Feb 14  +  NRT→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [74/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [75/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-Done: 0 prices saved, 76 errors.
+  [76/76] round-trip  YVR→NRT Feb 15  +  NRT→YVR Feb 22: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+Done: 4 prices saved, 72 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report-tokyo.html
