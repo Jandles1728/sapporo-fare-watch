@@ -1,25 +1,26 @@
-Running 68 searches (2026-12-29T09:41:19+00:00)
+Running 68 searches (2026-12-29T21:15:04+00:00)
   [1/68]    one-way  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [2/68]    one-way  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [3/68]    one-way  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [4/68]    one-way  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [5/68]    one-way  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [6/68]    one-way  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [6/68]    one-way  HND→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [7/68]    one-way  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [8/68]    one-way  NRT→SEA Feb 21: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [8/68]    one-way  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [9/68]    one-way  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [10/68]    one-way  NRT→YVR Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [10/68]    one-way  NRT→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [11/68]    one-way  NRT→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [12/68]    one-way  NRT→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [12/68]    one-way  NRT→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [13/68]    one-way  SEA→CTS Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [14/68]    one-way  SEA→CTS Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [15/68]    one-way  SEA→CTS Feb 14: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [15/68]    one-way  SEA→CTS Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [16/68]    one-way  SEA→CTS Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [17/68]    one-way  YVR→CTS Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [18/68]    one-way  YVR→CTS Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [19/68]    one-way  YVR→CTS Feb 14: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [20/68]    one-way  YVR→CTS Feb 15: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
-  [57/68] multi-city  YVR→CTS Feb 14  +  HND→YVR Feb 20: USD 1,416  ANA, Air Do
-  [68/68] multi-city  YVR→CTS Feb 15  +  NRT→YVR Feb 22: USD 1,186  JAL, Jetstar
-Done: 2 prices saved, 20 errors.
+  [19/68]    one-way  YVR→CTS Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [20/68]    one-way  YVR→CTS Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [23/68] multi-city  SEA→CTS Feb 12  +  HND→SEA Feb 22: USD 1,909  Delta, JAL
+  [35/68] multi-city  SEA→CTS Feb 14  +  HND→SEA Feb 22: USD 1,441  Delta, ANA
+  [37/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 21: USD 1,897  Air Canada
+Done: 3 prices saved, 20 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
