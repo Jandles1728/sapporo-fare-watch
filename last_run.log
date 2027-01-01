@@ -1,10 +1,10 @@
-Running 68 searches (2027-01-01T09:51:56+00:00)
-  [1/68]    one-way  HND→SEA Feb 20: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+Running 68 searches (2027-01-01T21:21:32+00:00)
+  [1/68]    one-way  HND→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [2/68]    one-way  HND→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [3/68]    one-way  HND→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
+  [3/68]    one-way  HND→SEA Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
   [4/68]    one-way  HND→YVR Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [5/68]    one-way  HND→YVR Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [6/68]    one-way  HND→YVR Feb 22: ERROR ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.
+  [6/68]    one-way  HND→YVR Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [7/68]    one-way  NRT→SEA Feb 20: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [8/68]    one-way  NRT→SEA Feb 21: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [9/68]    one-way  NRT→SEA Feb 22: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
@@ -17,8 +17,7 @@ Running 68 searches (2027-01-01T09:51:56+00:00)
   [16/68]    one-way  SEA→CTS Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [17/68]    one-way  YVR→CTS Feb 12: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [18/68]    one-way  YVR→CTS Feb 13: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [19/68]    one-way  YVR→CTS Feb 14: ERROR PageFormatError: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has cha
+  [19/68]    one-way  YVR→CTS Feb 14: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
   [20/68]    one-way  YVR→CTS Feb 15: ERROR PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).
-  [36/68] multi-city  SEA→CTS Feb 14  +  NRT→SEA Feb 20: USD 1,621  Air Canada
-Done: 1 prices saved, 20 errors.
+Done: 0 prices saved, 20 errors.
 Report written: /home/runner/work/sapporo-fare-watch/sapporo-fare-watch/report.html
